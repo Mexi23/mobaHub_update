@@ -1,0 +1,14 @@
+{
+  "visible": "true",
+  "cancellable": "true",
+  "message": "A new update is available. Please download the latest version.",
+  "button1": {
+    "text": "Cancel",
+    "action": "cancel"
+  },
+  "button2": {
+    "text": "Download",
+    "action": "download",
+    "url": ""
+  }
+}
